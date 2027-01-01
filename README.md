@@ -1,1 +1,1 @@
-https://studio.youtube.com/video/edmBlRGI9qA/edit
+https://youtube.com/watch?v=edmBlRGI9qA
